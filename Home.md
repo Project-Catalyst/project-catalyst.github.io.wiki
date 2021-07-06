@@ -10,3 +10,8 @@ Just quickly gathering some useful links and resources
 
 
 [Fund2 results pdf](https://drive.google.com/file/d/1ZEM12Mbc-gkdNrTg03-ORbGg3DUpug8A/view)
+
+
+[F4 Proposal](https://cardano.ideascale.com/a/dtd/350824-48088)
+[F5 Proposal](https://cardano.ideascale.com/a/dtd/350824-48088)
+[IETF - On Consensus and Humming in the IETF](https://datatracker.ietf.org/doc/html/rfc7282)
